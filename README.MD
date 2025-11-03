@@ -1,5 +1,6 @@
+ ## Live deployed Link
+ https://towett008.github.io/Merlin_assignments/
 # Personal Portfolio Website
-
 This is a simple and responsive **personal portfolio website** built using **HTML, CSS, and JavaScript**.  
 It introduces who I am, highlights my soft skills, and provides smooth interactive features such as a profile image slideshow and animated text.
 
